@@ -20,3 +20,5 @@ Whenever there is a conflict, communicate with other developers in a timely mann
 When working on implementing a feature, make sure to pull before pushing in order to verify that the newly implemented feature will work with any new updates made to the code. This can avoid conflicts.
 
 6. ## Issues:
+
+Create issues for the user stories of the project, with a breakdown of the task inside the description. Use the appropriate label tags in order to describe the content of the issue.
