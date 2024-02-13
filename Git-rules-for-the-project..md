@@ -13,7 +13,7 @@ When working on a feature, or fixing a bug, create a branch in order to work on 
 
 4. ## Merge conflicts:
 
-Whenever there is a conflict, communicate with other developers in a timely manner in o4rder to reduce delays, and make sure the applications functions properly.
+Whenever there is a conflict, communicate with other developers in a timely manner in order to reduce delays, and make sure the applications functions properly.
 
 5. ## Pull before pushing:
 
