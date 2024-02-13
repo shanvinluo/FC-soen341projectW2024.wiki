@@ -1,3 +1,10 @@
+### Project Management
+* Use GitHub issues in order to follow up on the distributed task. Resolve the issue when all the tasks have been completed.
+* Have meetings on a regular basis in order to have every developer on the same page, and keep coordinated. Additionally, note down relevant information about the meeting inside the meeting minutes.
+* Use the sprint organization in order to plan ahead, and establish deadlines for the implementation of a feature.
+* Track ALL the work done and organize it in a detailed log of activity, containing a timeline, how long it took to complete the task, and the description of the task.
+
+
 ### Contributors and roles
 * <strong> Shanvin Luo (40248485) (github.com/shanvinluo) </strong>: Product Manager, Full-Stack Developer: <br>
 As the Product Manager, I oversee the strategic development and execution of our car rental website, managing all aspects of its development while also actively participating in full-stack coding to ensure a seamless and robust application.
