@@ -1,2 +1,2 @@
 [## Burndown Chart](https://docs.google.com/spreadsheets/d/15ugfGIViJvjBlHNAMWT1XPmmQFueqln9fghppdNKLvE/edit#gid=298116467)
-[## Gantt Chart](https://docs.google.com/spreadsheets/d/1Ssk40htpj-csGrDk61Ti4r-dSQcziOTpMy6iU_vrh1E/edit?usp=sharing)
+[## Gantt Chart](https://docs.google.com/spreadsheets/d/1Ssk40htpj-csGrDk61Ti4r-dSQcziOTpMy6iU_vrh1E/edit?usp=sharing) ([PDF format](https://drive.google.com/file/d/1bSa2uFkHGGaQl1v1a8OmHeHYABWYgzTz/view?usp=sharing))
