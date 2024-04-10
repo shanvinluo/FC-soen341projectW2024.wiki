@@ -1,7 +1,7 @@
 ### Integrating security scanning tools into your static analysis process is crucial to identify and address potential security vulnerabilities in your codebase. One such powerful tool for security scanning that we used is CodeQL.
 
 ## Setting up CodeQL for our CI Pipeline:
-# To set up CodeQL for your CI pipeline, follow these steps:
+### To set up CodeQL for our CI pipeline, follow these steps:
 
 Install CodeQL CLI: Begin by installing the CodeQL CLI on the CI runner. This tool provides the necessary commands to run CodeQL analysis on your codebase.
 
