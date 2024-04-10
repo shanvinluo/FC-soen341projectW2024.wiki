@@ -3,15 +3,15 @@
 ## Setting up CodeQL for our CI Pipeline:
 ### To set up CodeQL for our CI pipeline, follow these steps:
 
-Install CodeQL CLI: Begin by installing the CodeQL CLI on the CI runner. This tool provides the necessary commands to run CodeQL analysis on your codebase.
+1. Install CodeQL CLI: Begin by installing the CodeQL CLI on the CI runner. This tool provides the necessary commands to run CodeQL analysis on your codebase.
 
-CodeQL Database Generation: Generate a CodeQL database for the codebase. This database contains the necessary metadata and information required for CodeQL analysis.
+2. CodeQL Database Generation: Generate a CodeQL database for the codebase. This database contains the necessary metadata and information required for CodeQL analysis.
 
-Run CodeQL Analysis: The CodeQL CLI is used to run the CodeQL analysis on your codebase. This analysis will identify potential security vulnerabilities, including but not limited to SQL injection, cross-site scripting (XSS), and code injection.
+3. Run CodeQL Analysis: The CodeQL CLI is used to run the CodeQL analysis on your codebase. This analysis will identify potential security vulnerabilities, including but not limited to SQL injection, cross-site scripting (XSS), and code injection.
 
-Report Generation: After the analysis is complete, a report is generated containing the findings of the CodeQL analysis. This report will provide detailed information about the identified security vulnerabilities and their severity levels.
+4. Report Generation: After the analysis is complete, a report is generated containing the findings of the CodeQL analysis. This report will provide detailed information about the identified security vulnerabilities and their severity levels.
 
-Integration with CI Pipeline: Integrated CodeQL analysis into our CI pipeline workflow. This ensures that every code change is automatically scanned for security vulnerabilities as part of the CI process.
+5. Integration with CI Pipeline: Integrated CodeQL analysis into our CI pipeline workflow. This ensures that every code change is automatically scanned for security vulnerabilities as part of the CI process.
 
 Advantages of Using CodeQL for Security Scans and why we chose it:
 - Advanced Analysis Techniques: CodeQL uses advanced analysis techniques, including semantic code analysis and dataflow analysis, to identify security vulnerabilities accurately.
